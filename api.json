@@ -1,0 +1,38 @@
+{
+ "name": "signature-physical-chemistry",
+ "records": 142,
+ "signature_records": 142,
+ "domains": {
+  "Thermodynamics": 24,
+  "Kinetics & Transport": 18,
+  "Quantum Chemistry": 16,
+  "Spectroscopy": 14,
+  "Statistical Mechanics": 12,
+  "Electrochemistry": 12,
+  "Phases, Surfaces & Colloids": 14,
+  "Acid-Base, Equilibria & Solutions": 10,
+  "Photochemistry & Radiation": 6,
+  "Computational Chemistry Concepts": 8,
+  "Instruments, Units & History": 8
+ },
+ "endpoints": [
+  "data/public.json",
+  "data/signature.json",
+  "data/v2-public.json",
+  "data/v2-signature.json"
+ ],
+ "calculators": [
+  "gibbs",
+  "arrhenius",
+  "nernst",
+  "ph",
+  "van-der-waals",
+  "boltzmann",
+  "partition",
+  "spectroscopy",
+  "rate1",
+  "phase-rule",
+  "colligative",
+  "K-from-dG"
+ ]
+}

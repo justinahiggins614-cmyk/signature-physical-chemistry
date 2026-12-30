@@ -1,0 +1,5 @@
+SPEC DRAFT — NOT FILED. Signature Physical Chemistry learning system. By Anonymous of Peace.
+What: 142 stored records, calculators, generator, databases public+Signature, 2.0/phone/accessible.
+How: static site + JSON databases + client calculators; no keys in source.
+Vision: complete physical chemistry education linked to Singularity. Speculative Signature extensions labeled, never proven.
+Hazardous: NOT BUILT as listed on site.

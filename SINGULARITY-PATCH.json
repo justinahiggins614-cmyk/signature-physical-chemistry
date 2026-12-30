@@ -1,0 +1,30 @@
+{
+ "name": "Signature Physical Chemistry",
+ "slug": "signature-physical-chemistry",
+ "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/",
+ "v2": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/v2/",
+ "records": 142,
+ "domains": [
+  "Thermodynamics",
+  "Kinetics & Transport",
+  "Quantum Chemistry",
+  "Spectroscopy",
+  "Statistical Mechanics",
+  "Electrochemistry",
+  "Phases, Surfaces & Colloids",
+  "Acid-Base, Equilibria & Solutions",
+  "Photochemistry & Radiation",
+  "Computational Chemistry Concepts",
+  "Instruments, Units & History"
+ ],
+ "keywords": [
+  "physical chemistry",
+  "thermodynamics",
+  "kinetics",
+  "quantum chemistry",
+  "spectroscopy",
+  "statistical mechanics",
+  "electrochemistry"
+ ],
+ "related": "signature-chemistry (separate, linked)"
+}

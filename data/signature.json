@@ -1,0 +1,1287 @@
+{
+ "title": "Signature Physical Chemistry database",
+ "kind": "signature",
+ "count": 142,
+ "stored": true,
+ "generated": false,
+ "records": [
+  {
+   "id": "PC-0001-SIG",
+   "domain": "Thermodynamics",
+   "name": "Zeroth law",
+   "formula": "T_A=T_B, T_B=T_C => T_A=T_C",
+   "description": "Thermal equilibrium is transitive; this grounds temperature measurement. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0002-SIG",
+   "domain": "Thermodynamics",
+   "name": "First law",
+   "formula": "dU = dq + dw",
+   "description": "Energy is conserved; internal energy changes by heat and work (chemistry sign convention). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0003-SIG",
+   "domain": "Thermodynamics",
+   "name": "Second law",
+   "formula": "dS_universe >= 0",
+   "description": "Entropy of an isolated system never decreases; sets direction of spontaneous change. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0004-SIG",
+   "domain": "Thermodynamics",
+   "name": "Third law",
+   "formula": "S -> S0 as T->0",
+   "description": "Entropy approaches a constant (zero for a perfect crystal) at absolute zero. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0005-SIG",
+   "domain": "Thermodynamics",
+   "name": "Enthalpy",
+   "formula": "H = U + pV",
+   "description": "Heat content at constant pressure; q_p = delta H when only pV work. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0006-SIG",
+   "domain": "Thermodynamics",
+   "name": "Entropy",
+   "formula": "dS = dq_rev/T",
+   "description": "Measure of dispersal / microstate count; S = k_B ln W. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0007-SIG",
+   "domain": "Thermodynamics",
+   "name": "Gibbs energy",
+   "formula": "G = H - TS; dG = dH - T dS",
+   "description": "At constant T,p, dG<0 spontaneous, dG=0 equilibrium. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0008-SIG",
+   "domain": "Thermodynamics",
+   "name": "Helmholtz energy",
+   "formula": "A = U - TS",
+   "description": "At constant T,V, dA<0 spontaneous; maximum work = -dA. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0009-SIG",
+   "domain": "Thermodynamics",
+   "name": "Heat capacity",
+   "formula": "C_p=(dH/dT)_p, C_V=(dU/dT)_V",
+   "description": "Energy needed per kelvin; C_p-C_V=R for ideal gas per mole. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0010-SIG",
+   "domain": "Thermodynamics",
+   "name": "Chemical potential",
+   "formula": "mu_i=(dG/dn_i)_T,p,nj",
+   "description": "Partial molar Gibbs energy; drives matter transfer and equilibrium. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0011-SIG",
+   "domain": "Thermodynamics",
+   "name": "Fugacity",
+   "formula": "mu = mu\u00b0 + RT ln(f/f\u00b0)",
+   "description": "Effective pressure correcting real-gas non-ideality. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0012-SIG",
+   "domain": "Thermodynamics",
+   "name": "Activity",
+   "formula": "a = gamma * (c/c\u00b0)",
+   "description": "Effective concentration; gamma->1 in ideal dilute limit. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0013-SIG",
+   "domain": "Thermodynamics",
+   "name": "Phase rule",
+   "formula": "F = C - P + 2",
+   "description": "Degrees of freedom from components C and phases P. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0014-SIG",
+   "domain": "Thermodynamics",
+   "name": "Clausius-Clapeyron",
+   "formula": "d ln p/dT = dH_vap/(R T^2)",
+   "description": "Vapour pressure vs temperature along coexistence. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0015-SIG",
+   "domain": "Thermodynamics",
+   "name": "Chemical equilibrium",
+   "formula": "dG\u00b0 = -RT ln K",
+   "description": "Standard Gibbs energy fixes equilibrium constant K. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0016-SIG",
+   "domain": "Thermodynamics",
+   "name": "van't Hoff equation",
+   "formula": "d ln K/dT = dH\u00b0/(R T^2)",
+   "description": "How K shifts with temperature. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0017-SIG",
+   "domain": "Thermodynamics",
+   "name": "Solutions: Raoult law",
+   "formula": "p_i = x_i p_i*",
+   "description": "Ideal solution vapour pressure proportional to mole fraction. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0018-SIG",
+   "domain": "Thermodynamics",
+   "name": "Henry law",
+   "formula": "p_i = K_H x_i",
+   "description": "Dilute solute vapour pressure proportional to mole fraction. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0019-SIG",
+   "domain": "Thermodynamics",
+   "name": "Colligative: freezing depression",
+   "formula": "dT_f = K_f m",
+   "description": "Freezing point falls with molality m (i factor for electrolytes). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0020-SIG",
+   "domain": "Thermodynamics",
+   "name": "Colligative: boiling elevation",
+   "formula": "dT_b = K_b m",
+   "description": "Boiling point rises with nonvolatile solute molality. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0021-SIG",
+   "domain": "Thermodynamics",
+   "name": "Osmotic pressure",
+   "formula": "Pi = cRT (van't Hoff)",
+   "description": "Pressure to stop solvent flow across semipermeable membrane. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0022-SIG",
+   "domain": "Thermodynamics",
+   "name": "Maxwell relations",
+   "formula": "(dS/dV)_T=(d p/dT)_V etc.",
+   "description": "Cross-derivative identities from thermodynamic potentials. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0023-SIG",
+   "domain": "Thermodynamics",
+   "name": "Joule-Thomson effect",
+   "formula": "mu_JT=(dT/dp)_H",
+   "description": "Temperature change on throttling; basis of gas liquefaction. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0024-SIG",
+   "domain": "Thermodynamics",
+   "name": "Thermochemistry: Hess law",
+   "formula": "dH_path independent",
+   "description": "Enthalpy is a state function; cycles sum to zero. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0025-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Rate law",
+   "formula": "rate = k [A]^a [B]^b",
+   "description": "Empirical dependence of rate on concentrations; orders a,b. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0026-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Integrated rate law 0th",
+   "formula": "[A]=[A]0 - k t",
+   "description": "Linear decay; half-life depends on [A]0. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0027-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Integrated rate law 1st",
+   "formula": "ln[A]=ln[A]0 - k t; t1/2=ln2/k",
+   "description": "Exponential decay; half-life independent of [A]0. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0028-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Integrated rate law 2nd",
+   "formula": "1/[A]=1/[A]0 + k t",
+   "description": "Hyperbolic decay for single reactant second order. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0029-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Arrhenius equation",
+   "formula": "k = A exp(-Ea/RT)",
+   "description": "Rate constant grows exponentially as T rises / barrier falls. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0030-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Transition state theory",
+   "formula": "k=(k_B T/h) exp(-dG\u2021/RT)",
+   "description": "Activated complex equilibrium gives Eyring rate. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0031-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Reaction mechanisms",
+   "formula": "elementary steps sum to overall",
+   "description": "Sequence of elementary steps; rate-determining step limits rate. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0032-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Steady-state approximation",
+   "formula": "d[I]/dt approx 0",
+   "description": "Reactive intermediate concentration roughly constant. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0033-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Catalysis",
+   "formula": "lowers Ea, not dG",
+   "description": "Catalyst speeds both directions, regenerated, equilibrium unchanged. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0034-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Enzyme kinetics: Michaelis-Menten",
+   "formula": "v=Vmax[S]/(Km+[S])",
+   "description": "Saturation kinetics; Km = [S] at half Vmax (educational). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0035-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Diffusion: Fick first law",
+   "formula": "J = -D dc/dx",
+   "description": "Flux down concentration gradient; D diffusion coefficient. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0036-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Fick second law",
+   "formula": "dc/dt = D d2c/dx2",
+   "description": "Concentration evolution by diffusion. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0037-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Stokes-Einstein",
+   "formula": "D = k_B T/(6 pi eta r)",
+   "description": "Diffusion of sphere in viscous medium. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0038-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Viscosity",
+   "formula": "tau = eta du/dy",
+   "description": "Resistance to flow; eta dynamic viscosity. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0039-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Thermal conductivity",
+   "formula": "q = -kappa dT/dx",
+   "description": "Heat flux down temperature gradient (Fourier). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0040-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Conductivity / molar conductivity",
+   "formula": "Lambda_m = kappa/c",
+   "description": "Ionic conduction; Kohlrausch law at infinite dilution. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0041-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Chain reactions",
+   "formula": "initiation/propagation/termination",
+   "description": "Radical chains; branching can cause explosion limits (concept only). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0042-SIG",
+   "domain": "Kinetics & Transport",
+   "name": "Photochemical kinetics",
+   "formula": "rate prop. absorbed photons",
+   "description": "Quantum yield = molecules reacted per photon absorbed. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0043-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Wavefunction",
+   "formula": "psi; |psi|^2 = probability density",
+   "description": "State function; Born interpretation gives probabilities. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0044-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Schr\u00f6dinger equation",
+   "formula": "H psi = E psi",
+   "description": "Time-independent eigenvalue equation for stationary states. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0045-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Particle in a box",
+   "formula": "E_n=n^2 h^2/(8 m L^2)",
+   "description": "Quantized levels, nodes increase with n, zero-point energy. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0046-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Harmonic oscillator",
+   "formula": "E_v=(v+1/2) h nu",
+   "description": "Equally spaced vibrational levels; zero-point 1/2 h nu. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0047-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Rigid rotor",
+   "formula": "E_J=J(J+1) hbar^2/(2I)",
+   "description": "Rotational levels; I moment of inertia. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0048-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Hydrogen atom",
+   "formula": "E_n=-13.6 eV/n^2",
+   "description": "Exact one-electron energies; orbitals labelled n,l,m_l. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0049-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Atomic orbitals",
+   "formula": "s,p,d,f; l=0,1,2,3",
+   "description": "Angular shapes from spherical harmonics; nodes = n-1. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0050-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Pauli exclusion / Aufbau",
+   "formula": "no two e- same 4 quantum numbers",
+   "description": "Filling order, Hund rule for degenerate orbitals. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0051-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Molecular orbital theory",
+   "formula": "bond order=(n_b-n_a)/2",
+   "description": "Delocalized MOs; explains O2 paramagnetism. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0052-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Valence bond theory",
+   "formula": "localized bonds, hybridization",
+   "description": "sp, sp2, sp3 hybrids; resonance structures. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0053-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "H\u00fcckel theory",
+   "formula": "pi MO energies alpha + m beta",
+   "description": "Simple pi-electron model for conjugated systems. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0054-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Perturbation / variational",
+   "formula": "E_trial >= E_true",
+   "description": "Variational principle bounds ground-state energy. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0055-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Selection rules",
+   "formula": "d l = +/-1 (electric dipole)",
+   "description": "Transitions allowed/forbidden by symmetry and angular momentum. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0056-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Tunnelling",
+   "formula": "T ~ exp(-2 kappa L)",
+   "description": "Wavefunction penetrates classically forbidden barrier. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0057-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Spin / angular momentum",
+   "formula": "S, L, J coupling",
+   "description": "Electron spin 1/2; term symbols encode L,S,J. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0058-SIG",
+   "domain": "Quantum Chemistry",
+   "name": "Born-Oppenheimer approximation",
+   "formula": "nuclei fixed for e- motion",
+   "description": "Separates electronic and nuclear motion; potential energy surfaces. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0059-SIG",
+   "domain": "Spectroscopy",
+   "name": "Electromagnetic spectrum",
+   "formula": "E=h nu=hc/lambda",
+   "description": "Photon energy rises with frequency, falls with wavelength. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0060-SIG",
+   "domain": "Spectroscopy",
+   "name": "Beer-Lambert law",
+   "formula": "A=epsilon c l",
+   "description": "Absorbance proportional to concentration and path length. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0061-SIG",
+   "domain": "Spectroscopy",
+   "name": "Rotational spectroscopy",
+   "formula": "E_J=B J(J+1); B=h/(8 pi^2 c I)",
+   "description": "Microwave spectra give bond lengths via moment of inertia. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0062-SIG",
+   "domain": "Spectroscopy",
+   "name": "Vibrational spectroscopy",
+   "formula": "nu=(1/2pi)sqrt(k/mu)",
+   "description": "IR frequencies reflect bond force constant k and reduced mass mu. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0063-SIG",
+   "domain": "Spectroscopy",
+   "name": "IR selection rule",
+   "formula": "d dipole/dQ != 0",
+   "description": "Mode IR-active if dipole changes during vibration. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0064-SIG",
+   "domain": "Spectroscopy",
+   "name": "Raman spectroscopy",
+   "formula": "polarizability change",
+   "description": "Inelastic scattering; complementary to IR. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0065-SIG",
+   "domain": "Spectroscopy",
+   "name": "Electronic / UV-Vis",
+   "formula": "HOMO->LUMO etc.",
+   "description": "UV-Vis bands, chromophores, pi->pi* and n->pi* transitions. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0066-SIG",
+   "domain": "Spectroscopy",
+   "name": "Fluorescence / phosphorescence",
+   "formula": "S1->S0 / T1->S0 emission",
+   "description": "Singlet emission fast; triplet emission slower, spin-forbidden. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0067-SIG",
+   "domain": "Spectroscopy",
+   "name": "NMR concepts",
+   "formula": "nu = gamma B0/(2pi)",
+   "description": "Nuclear spin resonance; chemical shift, coupling, relaxation. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0068-SIG",
+   "domain": "Spectroscopy",
+   "name": "EPR concepts",
+   "formula": "h nu = g mu_B B",
+   "description": "Electron spin resonance for radicals / paramagnetic centres. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0069-SIG",
+   "domain": "Spectroscopy",
+   "name": "Mass spectrometry concepts",
+   "formula": "m/z separation",
+   "description": "Ion mass-to-charge; fragmentation patterns (concept/instrument). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0070-SIG",
+   "domain": "Spectroscopy",
+   "name": "X-ray diffraction",
+   "formula": "n lambda=2 d sin theta",
+   "description": "Bragg law; crystal structure from diffraction. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0071-SIG",
+   "domain": "Spectroscopy",
+   "name": "Photoelectron spectroscopy",
+   "formula": "E_kin=h nu - E_bind",
+   "description": "Binding energies of electrons; orbital energies. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0072-SIG",
+   "domain": "Spectroscopy",
+   "name": "Laser basics",
+   "formula": "stimulated emission, inversion",
+   "description": "Coherent light; population inversion and cavity feedback. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0073-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Boltzmann distribution",
+   "formula": "p_i prop. exp(-E_i/k_B T)",
+   "description": "Probability of microstate falls exponentially with energy. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0074-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Partition function",
+   "formula": "q=sum exp(-E_i/k_B T)",
+   "description": "Sum over states; gateway to all thermodynamic functions. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0075-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Canonical ensemble",
+   "formula": "fixed N,V,T",
+   "description": "System in thermal contact with reservoir. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0076-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Microcanonical ensemble",
+   "formula": "fixed N,V,E",
+   "description": "Isolated system; equal a priori probabilities. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0077-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Grand canonical ensemble",
+   "formula": "fixed mu,V,T",
+   "description": "Open system exchanging particles and energy. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0078-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Entropy: Boltzmann",
+   "formula": "S=k_B ln W",
+   "description": "W microstates compatible with macrostate. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0079-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Equipartition",
+   "formula": "1/2 k_B T per quadratic term",
+   "description": "Classical energy sharing; fails at low T (quantum freeze-out). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0080-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Maxwell-Boltzmann speeds",
+   "formula": "f(v) prop. v^2 exp(-mv^2/2kT)",
+   "description": "Molecular speed distribution in ideal gas. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0081-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Translational partition fn",
+   "formula": "q_trans=V/Lambda^3",
+   "description": "Thermal de Broglie wavelength Lambda. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0082-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Rotational / vibrational q",
+   "formula": "q_rot=T/(sigma theta_rot)",
+   "description": "Characteristic temperatures set quantum vs classical regime. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0083-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Chemical equilibrium from q",
+   "formula": "K from partition functions",
+   "description": "Molecular partition functions predict K. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0084-SIG",
+   "domain": "Statistical Mechanics",
+   "name": "Fermi-Dirac / Bose-Einstein",
+   "formula": "fermions / bosons occupancy",
+   "description": "Quantum statistics for electrons and photons/bosons. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0085-SIG",
+   "domain": "Electrochemistry",
+   "name": "Galvanic / electrolytic cells",
+   "formula": "anode oxidation, cathode reduction",
+   "description": "Spontaneous vs driven redox; salt bridge, electrodes. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0086-SIG",
+   "domain": "Electrochemistry",
+   "name": "Standard electrode potential",
+   "formula": "E\u00b0 vs SHE",
+   "description": "Relative reduction potentials; E\u00b0cell=E\u00b0cathode-E\u00b0anode. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0087-SIG",
+   "domain": "Electrochemistry",
+   "name": "Nernst equation",
+   "formula": "E=E\u00b0-(RT/nF)ln Q",
+   "description": "Cell potential vs composition; 59.16 mV/decade at 298K (n=1). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0088-SIG",
+   "domain": "Electrochemistry",
+   "name": "Gibbs and cell",
+   "formula": "dG=-n F E",
+   "description": "Electrical work links thermodynamics and electrochemistry. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0089-SIG",
+   "domain": "Electrochemistry",
+   "name": "Faraday laws",
+   "formula": "m prop. Q; F=96485 C/mol",
+   "description": "Charge passed quantifies electrolysis (educational). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0090-SIG",
+   "domain": "Electrochemistry",
+   "name": "Debye-H\u00fcckel limiting law",
+   "formula": "log gamma_pm=-A|z+z-|sqrt(I)",
+   "description": "Activity coefficients in dilute electrolytes; I ionic strength. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0091-SIG",
+   "domain": "Electrochemistry",
+   "name": "Ionic strength",
+   "formula": "I=1/2 sum c_i z_i^2",
+   "description": "Charge-weighted concentration measure. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0092-SIG",
+   "domain": "Electrochemistry",
+   "name": "Conductivity / Kohlrausch",
+   "formula": "Lambda_m=Lambda_m\u00b0-K sqrt(c)",
+   "description": "Strong electrolyte molar conductivity vs sqrt concentration. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0093-SIG",
+   "domain": "Electrochemistry",
+   "name": "Overpotential / kinetics",
+   "formula": "Butler-Volmer concept",
+   "description": "Electrode kinetics beyond equilibrium potential. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0094-SIG",
+   "domain": "Electrochemistry",
+   "name": "Batteries / fuel cells concepts",
+   "formula": "redox couples, electrolytes",
+   "description": "Energy storage principles, capacity, voltage (general). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0095-SIG",
+   "domain": "Electrochemistry",
+   "name": "Corrosion concepts",
+   "formula": "electrochemical oxidation",
+   "description": "Galvanic series, passivation, protection principles. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0096-SIG",
+   "domain": "Electrochemistry",
+   "name": "pH electrode / potentiometry",
+   "formula": "E prop. log a_H+",
+   "description": "Glass electrode measures hydrogen ion activity. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0097-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Phase diagrams",
+   "formula": "p-T, T-x diagrams",
+   "description": "Coexistence curves, triple point, critical point. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0098-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Lever rule",
+   "formula": "phase amounts from tie-line",
+   "description": "Mass balance gives phase fractions in two-phase region. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0099-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Azeotropes / eutectics",
+   "formula": "min/max boiling, lowest melt",
+   "description": "Non-ideal mixtures; eutectic composition melts lowest. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0100-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Surface tension",
+   "formula": "gamma = dG/dA",
+   "description": "Energy per area; capillarity, droplets, wetting. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0101-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Young equation / contact angle",
+   "formula": "cos theta=(gamma_sv-gamma_sl)/gamma_lv",
+   "description": "Wetting balance at three-phase line. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0102-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Adsorption: Langmuir",
+   "formula": "theta=K p/(1+K p)",
+   "description": "Monolayer adsorption isotherm, saturation coverage. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0103-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Adsorption: BET concept",
+   "formula": "multilayer isotherm",
+   "description": "Surface area measurement from gas adsorption. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0104-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Colloids / micelles",
+   "formula": "CMC, Tyndall, zeta potential",
+   "description": "Dispersed phases, surfactant aggregation, stability. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0105-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "DLVO concept",
+   "formula": "van der Waals vs electrostatic",
+   "description": "Colloid stability balance of attraction and repulsion. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0106-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Nucleation",
+   "formula": "critical nucleus, supersaturation",
+   "description": "Barrier to new phase formation; homogeneous vs heterogeneous. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0107-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Crystallography basics",
+   "formula": "unit cell, Bravais lattices",
+   "description": "14 Bravais lattices, Miller indices, packing. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0108-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Solid state: band theory",
+   "formula": "valence/conduction bands, gap",
+   "description": "Conductors, semiconductors, insulators by band gap. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0109-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Defects / doping concepts",
+   "formula": "vacancies, interstitials, n/p type",
+   "description": "Point defects tune conductivity and properties. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0110-SIG",
+   "domain": "Phases, Surfaces & Colloids",
+   "name": "Polymorphism",
+   "formula": "same composition, diff. structure",
+   "description": "Different crystal forms, different properties. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0111-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Acid dissociation",
+   "formula": "Ka, pKa=-log Ka",
+   "description": "Strength scale; lower pKa stronger acid. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0112-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "pH",
+   "formula": "pH=-log a_H+",
+   "description": "Acidity scale; neutral pH 7 only at 25C approx. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0113-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Henderson-Hasselbalch",
+   "formula": "pH=pKa+log([A-]/[HA])",
+   "description": "Buffer pH from ratio of conjugate pair. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0114-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Buffers",
+   "formula": "resist pH change",
+   "description": "Weak acid + conjugate base near pKa. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0115-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Solubility product",
+   "formula": "Ksp=[ions]^nu",
+   "description": "Saturation equilibrium; common-ion effect. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0116-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Complex formation",
+   "formula": "Kf stability constant",
+   "description": "Ligand binding equilibria, chelate effect concept. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0117-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Ionic equilibria / hydrolysis",
+   "formula": "salts hydrolyse",
+   "description": "Conjugate acid/base of weak species shifts pH. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0118-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Ideal vs real solutions",
+   "formula": "gamma, excess functions",
+   "description": "Deviations measured by activity coefficients. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0119-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Distillation concepts",
+   "formula": "volatility differences",
+   "description": "Fractional distillation, reflux (general principles). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0120-SIG",
+   "domain": "Acid-Base, Equilibria & Solutions",
+   "name": "Extraction / partition",
+   "formula": "K_D=c_org/c_aq",
+   "description": "Distribution between immiscible phases. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0121-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Absorption / excitation",
+   "formula": "S0->S1, intersystem crossing",
+   "description": "Jablonski diagram pathways after photon absorption. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0122-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Quantum yield",
+   "formula": "Phi=molecules/photons absorbed",
+   "description": "Efficiency; can exceed 1 in chain processes. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0123-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Photolysis concepts",
+   "formula": "bond cleavage by light",
+   "description": "General principle; hazardous specifics NOT BUILT. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0124-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Photosynthesis physical chem",
+   "formula": "light harvesting, charge separation",
+   "description": "Energy/electron transfer concepts in natural systems. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0125-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Solar cells concepts",
+   "formula": "photon->electron-hole pair",
+   "description": "Photovoltaic conversion, band gap matching. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0126-SIG",
+   "domain": "Photochemistry & Radiation",
+   "name": "Radiation chemistry concepts",
+   "formula": "ionization, radicals",
+   "description": "General educational concepts only. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0127-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Hartree-Fock concept",
+   "formula": "mean-field, Slater determinant",
+   "description": "Self-consistent field approximation. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0128-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Density functional theory",
+   "formula": "E[rho] functional",
+   "description": "Exchange-correlation approximations; widely used. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0129-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Basis sets",
+   "formula": "STO/GTO, split-valence, polarization",
+   "description": "Functions expanding molecular orbitals. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0130-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Molecular dynamics",
+   "formula": "Newton equations, force fields",
+   "description": "Trajectories, thermostats, sampling (concept). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0131-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Monte Carlo methods",
+   "formula": "random sampling, Metropolis",
+   "description": "Ensemble averages without dynamics. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0132-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Geometry optimization",
+   "formula": "minimize E vs coordinates",
+   "description": "Stationary points, frequencies confirm minima. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0133-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "Solvation models",
+   "formula": "implicit vs explicit",
+   "description": "Continuum dielectric vs solvent molecules. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0134-SIG",
+   "domain": "Computational Chemistry Concepts",
+   "name": "QSPR / cheminformatics concept",
+   "formula": "descriptors -> properties",
+   "description": "Statistical structure-property relations. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0135-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "SI units / constants",
+   "formula": "R, k_B, h, c, N_A, F",
+   "description": "CODATA constants; exact defined SI constants since 2019. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0136-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "Calorimetry",
+   "formula": "q=C dT, bomb calorimeter",
+   "description": "Measuring heat, dH and dU. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0137-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "Chromatography concepts",
+   "formula": "stationary/mobile phase",
+   "description": "Separation by partitioning; retention, resolution. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0138-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "Electroanalytical methods",
+   "formula": "voltammetry, amperometry concepts",
+   "description": "Current-potential measurements (general). Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0139-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "Thermal analysis",
+   "formula": "DSC, TGA concepts",
+   "description": "Heat flow / mass vs temperature. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0140-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "History: Gibbs, Boltzmann, Arrhenius",
+   "formula": "public historical figures",
+   "description": "Founders of thermodynamics, statistical mechanics, kinetics. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0141-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "History: Curie, Pauling, Eyring",
+   "formula": "public historical figures",
+   "description": "Radioactivity, chemical bond, transition state theory. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  },
+  {
+   "id": "PC-0142-SIG",
+   "domain": "Instruments, Units & History",
+   "name": "Applications overview",
+   "formula": "energy, materials, pharma, climate",
+   "description": "Physical chemistry underpins catalysis, batteries, atmosphere. Signature/boundless extension: speculative, labeled, never proven; use public record for facts.",
+   "source": "OpenStax / NIST / IUPAC concepts, own words",
+   "kind": "Signature speculative"
+  }
+ ]
+}

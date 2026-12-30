@@ -1,0 +1,4 @@
+LESSON: Physical chemistry in one sitting. By Anonymous of Peace.
+1 Thermodynamics: energy, entropy, Gibbs decides spontaneity. 2 Kinetics: how fast, Arrhenius.
+3 Quantum: levels are quantized. 4 Spectroscopy: light reveals levels. 5 Statistical mechanics: microstates -> entropy.
+Try calculators on site: Gibbs, Arrhenius, Nernst. Sources: OpenStax, NIST, IUPAC concepts.
